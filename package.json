@@ -1,0 +1,10 @@
+{
+  "name": "medauth-v3",
+  "version": "3.0.0",
+  "description": "MedAuth v3 - Full security with blockchain",
+  "scripts": {
+    "install:all":    "cd backend && npm install && cd ../frontend && npm install",
+    "start:backend":  "cd backend && npm run dev",
+    "start:frontend": "cd frontend && npm start"
+  }
+}
